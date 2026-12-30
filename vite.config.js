@@ -36,7 +36,7 @@ export default defineConfig(({}) => {
       rollupOptions: {
         output: {
           manualChunks: {
-            vue: ["vue", "vue-router", "axios", "dayjs"],
+            vue: ["vue", "vue-router", "dayjs"],
             echarts: ["echarts/core", "echarts/charts"]
           }
         }

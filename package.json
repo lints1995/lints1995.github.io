@@ -10,7 +10,6 @@
   },
   "dependencies": {
     "@vant/touch-emulator": "^1.4.0",
-    "axios": "^1.6.8",
     "dayjs": "^1.11.10",
     "echarts": "^5.5.0",
     "vant": "^4.8.7",

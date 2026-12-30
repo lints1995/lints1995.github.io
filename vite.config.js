@@ -29,6 +29,7 @@ export default defineConfig({
     extensions: [".mjs", ".js", ".json", ".vue"]
   },
   build: {
+    outDir: "docs",
     chunkSizeWarningLimit: 1024,
     rollupOptions: {
       output: {
@@ -40,3 +41,4 @@ export default defineConfig({
     }
   }
 });
+

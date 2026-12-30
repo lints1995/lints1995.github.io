@@ -7,7 +7,7 @@ import { VantResolver } from "@vant/auto-import-resolver";
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: "/lints1995.github.io/",
+  base: "./",
   esbuild: {
     pure: ["console.log"], // 删除 console.log
     drop: ["debugger"] // 删除 debugger

@@ -30,34 +30,20 @@ const items = [
   {
     title: "搜索",
     path: "/search",
-    isLogin: false,
     icon: getImage("search.png")
   },
   {
     title: "每月统计",
     path: "/month",
-    icon: getImage("month.png"),
-    isLogin: true
+    icon: getImage("month.png")
   },
   {
     title: "复利计算器",
     path: "/compoundCalc",
-    icon: getRemoteImage("/icons/calc.png"),
-    isLogin: false
+    icon: getRemoteImage("/icons/calc.png")
   }
 ];
 const onClick = (item) => {
-  if (item.isLogin) {
-    const token = getToken();
-    if (!token) {
-      router.push("/login");
-      return;
-    }
-  }
-  if (item.path.includes("http")) {
-    window.location.href = item.path;
-    return;
-  }
   router.push(item.path);
 };
 </script>

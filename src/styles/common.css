@@ -1,0 +1,118 @@
+/* src/styles/theme.css */
+
+/* 1. 定义你自己的设计变量 */
+:root {
+  --primary: #fed432; /* 主色 */
+  --primary-light: #ffe04f;
+  --primary-deep: #f7bc0f;
+  --on-primary: #4a3a04; /* 主色上的深色文字 */
+  --ink: #333; /* 主文字 */
+  --ink-2: #8b8676; /* 次级文字 */
+  --ink-3: #b9b4a3; /* 弱化文字 */
+  --bg: #f7f6f1; /* 页面底色（暖白） */
+  --card: #ffffff;
+  --line: #efede4;
+  --radius-lg: 20px;
+  --shadow-card: 0 6px 20px rgba(72, 58, 8, 0.07);
+  --shadow-avatar: 0 10px 26px rgba(199, 145, 0, 0.35);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 2. 覆盖 Vant 4 的基础变量 */
+/* 使用 :root:root 提高优先级，确保覆盖 Vant 默认值 */
+:root:root {
+  /* 主色 */
+  --van-primary-color: var(--primary);
+
+  /* 文字颜色 */
+  --van-text-color: var(--ink);
+  --van-text-color-2: var(--ink-2);
+  --van-text-color-3: var(--ink-3);
+
+  /* 背景色 */
+  --van-background: var(--bg);
+  --van-background-2: var(--card);
+
+  /* 边框颜色 */
+  --van-border-color: var(--line);
+
+  /* 圆角（可根据需要调整） */
+  --van-radius-md: 8px; /* 中等圆角，很多组件默认使用 */
+  --van-radius-lg: var(--radius-lg);
+
+  /* 按钮：主色按钮的文字颜色改为深色，保证可读性 */
+  --van-button-primary-color: var(--on-primary);
+  /* 显式指定主色按钮的背景和边框，确保使用你的主色 */
+  --van-button-primary-background: var(--primary);
+  --van-button-primary-border-color: var(--primary);
+
+  /* 其他语义色（保持 Vant 默认，或按需修改） */
+  --van-success-color: #07c160;
+  --van-danger-color: #ee0a24;
+  --van-warning-color: #ff976a;
+
+  /* 可选：调整主色按钮的点击态颜色（Vant 默认会变暗，这里用深色主色） */
+  --van-button-primary-background--active: var(--primary-deep);
+  --van-button-primary-border-color--active: var(--primary-deep);
+}
+
+.tip-title,
+.just,
+.negative,
+.total,
+.tip-text {
+  font-size: 12px;
+  line-height: 140%;
+}
+.tip-title {
+  color: rgba(153, 153, 153, 1);
+}
+.total {
+  font-weight: bolder;
+}
+.just {
+  color: #ff6700 !important;
+}
+.negative {
+  color: #38ae84 !important;
+}
+.default {
+  color: rgba(102, 102, 102, 1) !important;
+}
+.label-class {
+  font-size: 10px !important;
+}
+/* ========== 动画 ========== */
+@keyframes fade-down {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  70% {
+    transform: scale(1.05);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

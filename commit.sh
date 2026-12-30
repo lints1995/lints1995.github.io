@@ -1,4 +1,5 @@
 # !/bin/zsh
+yarn build
 # 提交
 git pull origin main
 git add .

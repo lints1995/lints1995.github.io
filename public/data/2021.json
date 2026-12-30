@@ -1,0 +1,42 @@
+{
+    "2021-09": {
+        "month": "2021-09",
+        "total": "50000.00",
+        "currentTotal": "49481.34",
+        "profitAmount": "-518.66",
+        "profitRatio": -1.04,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2021-10": {
+        "month": "2021-10",
+        "total": "50000.00",
+        "currentTotal": "48960.88",
+        "profitAmount": "-1039.12",
+        "profitRatio": -2.08,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2021-11": {
+        "month": "2021-11",
+        "total": "50000.00",
+        "currentTotal": "48674.60",
+        "profitAmount": "-1325.40",
+        "profitRatio": -2.65,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2021-12": {
+        "month": "2021-12",
+        "total": "50000.00",
+        "currentTotal": "47487.32",
+        "profitAmount": "-2512.68",
+        "profitRatio": -5.03,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    }
+}

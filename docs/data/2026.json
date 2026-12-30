@@ -1,0 +1,112 @@
+{
+    "2026-01": {
+        "month": "2026-01",
+        "total": "118782.82",
+        "currentTotal": "135708.11",
+        "profitAmount": "16925.29",
+        "profitRatio": 14.25,
+        "totalAdd": "2600.00",
+        "totalReduce": "40000.00",
+        "totalChangeDesc": "存入：2600（固定存入）；\n取出：40000 （还她妈帐）"
+    },
+    "2026-02": {
+        "month": "2026-02",
+        "total": "73782.82",
+        "currentTotal": "90452.30",
+        "profitAmount": "16669.48",
+        "profitRatio": 22.59,
+        "totalAdd": "15000.00",
+        "totalReduce": "60000.00",
+        "totalChangeDesc": "存入：15000（固定存入）；\n取出：60000（还她妈钱）"
+    },
+    "2026-03": {
+        "month": "2026-03",
+        "total": "76982.82",
+        "currentTotal": "92162.13",
+        "profitAmount": "15179.31",
+        "profitRatio": 19.72,
+        "totalAdd": "3200.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：3200（固定存入）"
+    },
+    "2026-04": {
+        "month": "2026-04",
+        "total": "78982.82",
+        "currentTotal": "92050.41",
+        "profitAmount": "13067.59",
+        "profitRatio": 16.54,
+        "totalAdd": "2000.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：2000"
+    },
+    "2026-05": {
+        "month": "2026-05",
+        "total": "80982.82",
+        "currentTotal": "87610.85",
+        "profitAmount": "6628.03",
+        "profitRatio": 8.18,
+        "totalAdd": "2000.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：2000（定存）"
+    },
+    "2026-06": {
+        "month": "2026-06",
+        "total": "82982.82",
+        "currentTotal": "82737.53",
+        "profitAmount": "-245.29",
+        "profitRatio": -0.3,
+        "totalAdd": "2000.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：2000"
+    },
+    "2026-07": {
+        "month": "2026-07",
+        "total": "84982.82",
+        "currentTotal": "91670.87",
+        "profitAmount": "6688.05",
+        "profitRatio": 7.87,
+        "totalAdd": "2000.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：2000"
+    },
+    "2026-08": {
+        "month": "2026-08",
+        "total": "85982.82",
+        "currentTotal": "88822.86",
+        "profitAmount": "2840.04",
+        "profitRatio": 3.3,
+        "totalAdd": "1000.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：1000"
+    },
+    "2026-09": {
+        "month": "2026-09",
+        "total": "87982.82",
+        "currentTotal": "89518.90",
+        "profitAmount": "1536.08",
+        "profitRatio": 1.75,
+        "totalAdd": "2000.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：2000"
+    },
+    "2026-10": {
+        "month": "2026-10",
+        "total": "89982.82",
+        "currentTotal": "94842.96",
+        "profitAmount": "4860.14",
+        "profitRatio": 5.4,
+        "totalAdd": "2000.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：2000"
+    },
+    "2026-11": {
+        "month": "2026-11",
+        "total": "92982.82",
+        "currentTotal": "98348.50",
+        "profitAmount": "5365.68",
+        "profitRatio": 5.77,
+        "totalAdd": "3000.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：3000"
+    }
+}

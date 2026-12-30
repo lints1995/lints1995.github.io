@@ -1,0 +1,122 @@
+{
+    "2023-01": {
+        "month": "2023-01",
+        "total": "39917.19",
+        "currentTotal": "31541.25",
+        "profitAmount": "-8375.94",
+        "profitRatio": -20.98,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2023-02": {
+        "month": "2023-02",
+        "total": "39917.19",
+        "currentTotal": "29744.29",
+        "profitAmount": "-10172.90",
+        "profitRatio": -25.49,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2023-03": {
+        "month": "2023-03",
+        "total": "39917.19",
+        "currentTotal": "30239.04",
+        "profitAmount": "-9678.15",
+        "profitRatio": -24.25,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2023-04": {
+        "month": "2023-04",
+        "total": "25051.18",
+        "currentTotal": "14815.68",
+        "profitAmount": "-10235.50",
+        "profitRatio": -40.86,
+        "totalAdd": "0.00",
+        "totalReduce": "16346.16",
+        "totalChangeDesc": "取出：16346.16（结婚）"
+    },
+    "2023-05": {
+        "month": "2023-05",
+        "total": "25051.18",
+        "currentTotal": "13996.29",
+        "profitAmount": "-11054.89",
+        "profitRatio": -44.13,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2023-06": {
+        "month": "2023-06",
+        "total": "25051.18",
+        "currentTotal": "13647.31",
+        "profitAmount": "-11403.87",
+        "profitRatio": -45.52,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2023-07": {
+        "month": "2023-07",
+        "total": "25051.18",
+        "currentTotal": "14781.66",
+        "profitAmount": "-10269.52",
+        "profitRatio": -40.99,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2023-08": {
+        "month": "2023-08",
+        "total": "25051.18",
+        "currentTotal": "16759.69",
+        "profitAmount": "-8291.49",
+        "profitRatio": -33.1,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2023-09": {
+        "month": "2023-09",
+        "total": "25051.18",
+        "currentTotal": "16139.71",
+        "profitAmount": "-8911.47",
+        "profitRatio": -35.57,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2023-10": {
+        "month": "2023-10",
+        "total": "25051.18",
+        "currentTotal": "15595.29",
+        "profitAmount": "-9455.89",
+        "profitRatio": -37.75,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2023-11": {
+        "month": "2023-11",
+        "total": "25051.18",
+        "currentTotal": "15754.45",
+        "profitAmount": "-9296.73",
+        "profitRatio": -37.11,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2023-12": {
+        "month": "2023-12",
+        "total": "25051.18",
+        "currentTotal": "15908.06",
+        "profitAmount": "-9143.12",
+        "profitRatio": -36.5,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    }
+}

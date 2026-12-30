@@ -1,5 +1,5 @@
 <template>
-  <PageLayout title="首页" showTabbar showNavBar>
+  <PageLayout title="首页" showNavBar>
     <div class="page">
       <nav class="menu-card">
         <div
@@ -34,33 +34,6 @@ const items = [
     icon: getImage("search.png")
   },
   {
-    title: "相册",
-    path: "/album",
-    icon: getImage("album.png"),
-    isLogin: false
-  },
-  {
-    title: "指数",
-    path: `/iframe?url=https://danjuanfunds.com/djmodule/value-center&title=${encodeURI(
-      "指数"
-    )}`,
-    isLogin: false,
-    icon: getImage("index.png")
-  },
-  {
-    title: "自选",
-    path: "/fundRecommend",
-    icon: getImage("self_selected.png"),
-    isLogin: true
-  },
-  {
-    title: "定投设置",
-    path: "/amount",
-    icon: getImage("fixed_set.png"),
-    isLogin: true
-  },
-
-  {
     title: "每月统计",
     path: "/month",
     icon: getImage("month.png"),
@@ -70,18 +43,6 @@ const items = [
     title: "复利计算器",
     path: "/compoundCalc",
     icon: getRemoteImage("/icons/calc.png"),
-    isLogin: false
-  },
-  {
-    title: "Choice",
-    path: "https://choice.lzcloud.cc",
-    icon: getRemoteImage("/icons/6.png"),
-    isLogin: false
-  },
-  {
-    title: "小亦的故事",
-    path: "",
-    icon: getRemoteImage("/icons/12.png"),
     isLogin: false
   }
 ];

@@ -1,0 +1,122 @@
+{
+    "2025-01": {
+        "month": "2025-01",
+        "total": "100782.82",
+        "currentTotal": "92448.91",
+        "profitAmount": "-8333.91",
+        "profitRatio": -8.27,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": null
+    },
+    "2025-02": {
+        "month": "2025-02",
+        "total": "100782.82",
+        "currentTotal": "94627.19",
+        "profitAmount": "-6155.63",
+        "profitRatio": -6.11,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2025-03": {
+        "month": "2025-03",
+        "total": "100782.82",
+        "currentTotal": "96118.99",
+        "profitAmount": "-4663.83",
+        "profitRatio": -4.63,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2025-04": {
+        "month": "2025-04",
+        "total": "100782.82",
+        "currentTotal": "93612.78",
+        "profitAmount": "-7170.04",
+        "profitRatio": -7.11,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2025-05": {
+        "month": "2025-05",
+        "total": "100782.82",
+        "currentTotal": "95697.90",
+        "profitAmount": "-5084.92",
+        "profitRatio": -5.05,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2025-06": {
+        "month": "2025-06",
+        "total": "100782.82",
+        "currentTotal": "97881.11",
+        "profitAmount": "-2901.71",
+        "profitRatio": -2.88,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": null
+    },
+    "2025-07": {
+        "month": "2025-07",
+        "total": "185782.82",
+        "currentTotal": "192953.40",
+        "profitAmount": "7170.58",
+        "profitRatio": 3.86,
+        "totalAdd": "85000.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：85000（固定存入）"
+    },
+    "2025-08": {
+        "month": "2025-08",
+        "total": "187782.82",
+        "currentTotal": "205750.42",
+        "profitAmount": "17967.60",
+        "profitRatio": 9.57,
+        "totalAdd": "2000.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：2000（固定存入）"
+    },
+    "2025-09": {
+        "month": "2025-09",
+        "total": "149782.82",
+        "currentTotal": "171414.18",
+        "profitAmount": "21631.36",
+        "profitRatio": 14.44,
+        "totalAdd": "2000.00",
+        "totalReduce": "40000.00",
+        "totalChangeDesc": "存入：2000（固定存入）；\n取出：40000（还她妈帐）"
+    },
+    "2025-10": {
+        "month": "2025-10",
+        "total": "152182.82",
+        "currentTotal": "170701.47",
+        "profitAmount": "18518.65",
+        "profitRatio": 12.17,
+        "totalAdd": "2400.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：2400（固定存入）"
+    },
+    "2025-11": {
+        "month": "2025-11",
+        "total": "154182.82",
+        "currentTotal": "172424.17",
+        "profitAmount": "18241.35",
+        "profitRatio": 11.83,
+        "totalAdd": "2000.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：2000（固定存入）"
+    },
+    "2025-12": {
+        "month": "2025-12",
+        "total": "156182.82",
+        "currentTotal": "172778.55",
+        "profitAmount": "16595.73",
+        "profitRatio": 10.63,
+        "totalAdd": "2000.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：2000（固定存入）"
+    }
+}

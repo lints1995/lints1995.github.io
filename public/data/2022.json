@@ -1,0 +1,122 @@
+{
+    "2022-01": {
+        "month": "2022-01",
+        "total": "50000.00",
+        "currentTotal": "42767.96",
+        "profitAmount": "-7232.04",
+        "profitRatio": -14.46,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2022-02": {
+        "month": "2022-02",
+        "total": "50000.00",
+        "currentTotal": "43350.68",
+        "profitAmount": "-6649.32",
+        "profitRatio": -13.3,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2022-03": {
+        "month": "2022-03",
+        "total": "50000.00",
+        "currentTotal": "41301.19",
+        "profitAmount": "-8698.81",
+        "profitRatio": -17.4,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2022-04": {
+        "month": "2022-04",
+        "total": "50000.00",
+        "currentTotal": "38518.66",
+        "profitAmount": "-11481.34",
+        "profitRatio": -22.96,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2022-05": {
+        "month": "2022-05",
+        "total": "50000.00",
+        "currentTotal": "40548.69",
+        "profitAmount": "-9451.31",
+        "profitRatio": -18.9,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2022-06": {
+        "month": "2022-06",
+        "total": "50000.00",
+        "currentTotal": "44258.82",
+        "profitAmount": "-5741.18",
+        "profitRatio": -11.48,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2022-07": {
+        "month": "2022-07",
+        "total": "50000.00",
+        "currentTotal": "41489.61",
+        "profitAmount": "-8510.39",
+        "profitRatio": -17.02,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2022-08": {
+        "month": "2022-08",
+        "total": "50000.00",
+        "currentTotal": "40945.19",
+        "profitAmount": "-9054.81",
+        "profitRatio": -18.11,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2022-09": {
+        "month": "2022-09",
+        "total": "50000.00",
+        "currentTotal": "37423.46",
+        "profitAmount": "-12576.54",
+        "profitRatio": -25.15,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2022-10": {
+        "month": "2022-10",
+        "total": "50000.00",
+        "currentTotal": "35441.89",
+        "profitAmount": "-14558.11",
+        "profitRatio": -29.12,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2022-11": {
+        "month": "2022-11",
+        "total": "50600.00",
+        "currentTotal": "40383.52",
+        "profitAmount": "-10216.48",
+        "profitRatio": -20.19,
+        "totalAdd": "600.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：600"
+    },
+    "2022-12": {
+        "month": "2022-12",
+        "total": "39917.19",
+        "currentTotal": "29637.75",
+        "profitAmount": "-10279.44",
+        "profitRatio": -25.75,
+        "totalAdd": "0.00",
+        "totalReduce": "10682.81",
+        "totalChangeDesc": "取出：10682.81（结婚）"
+    }
+}

@@ -1,0 +1,122 @@
+{
+    "2024-01": {
+        "month": "2024-01",
+        "total": "25051.18",
+        "currentTotal": "15425.23",
+        "profitAmount": "-9625.95",
+        "profitRatio": -38.43,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2024-02": {
+        "month": "2024-02",
+        "total": "25051.18",
+        "currentTotal": "13589.35",
+        "profitAmount": "-11461.83",
+        "profitRatio": -45.75,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": null
+    },
+    "2024-03": {
+        "month": "2024-03",
+        "total": "25051.18",
+        "currentTotal": "15183.02",
+        "profitAmount": "-9868.16",
+        "profitRatio": -39.39,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2024-04": {
+        "month": "2024-04",
+        "total": "25051.18",
+        "currentTotal": "15883.54",
+        "profitAmount": "-9167.64",
+        "profitRatio": -36.6,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2024-05": {
+        "month": "2024-05",
+        "total": "25051.18",
+        "currentTotal": "16131.14",
+        "profitAmount": "-8920.04",
+        "profitRatio": -35.61,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2024-06": {
+        "month": "2024-06",
+        "total": "25051.18",
+        "currentTotal": "15455.12",
+        "profitAmount": "-9596.06",
+        "profitRatio": -38.31,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2024-07": {
+        "month": "2024-07",
+        "total": "25051.18",
+        "currentTotal": "15254.06",
+        "profitAmount": "-9797.12",
+        "profitRatio": -39.11,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2024-08": {
+        "month": "2024-08",
+        "total": "25051.18",
+        "currentTotal": "14908.99",
+        "profitAmount": "-10142.19",
+        "profitRatio": -40.49,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2024-09": {
+        "month": "2024-09",
+        "total": "25051.18",
+        "currentTotal": "17818.78",
+        "profitAmount": "-7232.40",
+        "profitRatio": -28.87,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2024-10": {
+        "month": "2024-10",
+        "total": "25051.18",
+        "currentTotal": "17453.98",
+        "profitAmount": "-7597.20",
+        "profitRatio": -30.33,
+        "totalAdd": "0.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": ""
+    },
+    "2024-11": {
+        "month": "2024-11",
+        "total": "73499.18",
+        "currentTotal": "65937.09",
+        "profitAmount": "-7562.09",
+        "profitRatio": -10.29,
+        "totalAdd": "48448.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入: 21000（转入存入）；\n存入: 24448（转入存入）；\n存入: 3000（转入存入）；"
+    },
+    "2024-12": {
+        "month": "2024-12",
+        "total": "76782.82",
+        "currentTotal": "68825.50",
+        "profitAmount": "-7957.32",
+        "profitRatio": -10.36,
+        "totalAdd": "3283.64",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：3283.64（转入存入）"
+    }
+}

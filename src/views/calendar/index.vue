@@ -113,7 +113,8 @@
 </template>
 
 <script setup>
-import { ApiMonthStatistics } from "@/utils/api";
+// import { ApiMonthStatistics } from "@/utils/api";
+import { getYearData, flattenYearData } from "@/utils/getData";
 import { onMounted, ref } from "vue";
 import dayjs from "dayjs";
 import { FormatAmount, SemicolonSplitStr } from "@/utils/tools";
@@ -135,7 +136,7 @@ const init = () => {
 };
 const getCurrentYearData = async () => {
   try {
-    const res = await getYearData(selectedYear.value[0]);
+    const res = await getData(selectedYear.value[0]);
     await generateCalendar(res);
     clickMonth.value = "";
     handleClickItem({
@@ -145,11 +146,11 @@ const getCurrentYearData = async () => {
     //
   }
 };
-const getYearData = async (yearMonth) => {
+const getData = async (yearMonth) => {
   try {
-    const res = await ApiMonthStatistics(yearMonth);
-    if (!res) return false;
-    return res;
+    const res = await getYearData(yearMonth);
+    if (!res.data) return false;
+    return res.data;
   } catch (err) {
     return false;
   }

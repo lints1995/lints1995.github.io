@@ -58,9 +58,9 @@
 <script setup>
 import { useRouter } from "vue-router";
 import { onMounted, ref, getCurrentInstance } from "vue";
-import { ApiMonthStatistics } from "@/utils/api";
 import { FormatAmount } from "@/utils/tools";
 import PageLayout from "@c/PageLayout";
+import { getYearData, flattenYearData } from "@/utils/getData";
 
 const router = useRouter();
 const { proxy } = getCurrentInstance();
@@ -83,12 +83,13 @@ const init = async function () {
   try {
     allData.value = {};
     categoryData.value = [];
-    const res = await ApiMonthStatistics();
-    if (!res) return;
+    const res = await getYearData();
+    const data = flattenYearData(res);
+    if (!data) return;
     const resReverse = {};
-    const keys = Object.keys(res).reverse();
+    const keys = Object.keys(data).reverse();
     keys.forEach((key) => {
-      resReverse[key] = res[key];
+      resReverse[key] = data[key];
     });
     allData.value = resReverse;
     for (const key in allData.value) {

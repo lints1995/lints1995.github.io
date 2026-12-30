@@ -6,9 +6,9 @@ import Components from "unplugin-vue-components/vite";
 import { VantResolver } from "@vant/auto-import-resolver";
 
 // https://vitejs.dev/config/
-export default defineConfig(({ command }) => {
+export default defineConfig(({}) => {
   return {
-    base: command === "build" ? "/lints1995.github.io/" : "/",
+    base: "/",
     esbuild: {
       pure: ["console.log"], // 删除 console.log
       drop: ["debugger"] // 删除 debugger

@@ -108,5 +108,15 @@
         "totalAdd": "3000.00",
         "totalReduce": "0.00",
         "totalChangeDesc": "存入：3000"
+    },
+    "2026-12": {
+        "month": "2026-12",
+        "total": "94982.82",
+        "currentTotal": "104197.66",
+        "profitAmount": "9214.84",
+        "profitRatio": 9.70,
+        "totalAdd": "2000.00",
+        "totalReduce": "0.00",
+        "totalChangeDesc": "存入：2000"
     }
 }
